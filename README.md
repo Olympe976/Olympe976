@@ -1,152 +1,95 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00D9FF&height=200&section=header&text=Olympe%20ATCHATIN&fontColor=ffffff&fontSize=50&animation=fadeIn&fontAlignY=38&desc=L2%20GLSI%20%40%20ESP%20Dakar%20%E2%80%A2%20Dev%20%26%20ML%20enthusiast&descAlignY=58&descSize=18" />
+# Mahuna Olympe ATCHATIN
 
-<!-- ═══════════════ TYPING EFFECT ═══════════════ -->
-<div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Salut%2C+moi+c'est+Olympe+%F0%9F%91%8B;Je+build+des+trucs+en+Python%2C+Java+%26+PHP;Machine+Learning+by+day%2C+Chess+by+night+%E2%99%9E)](https://git.io/typing-svg)
+Étudiant en Licence 3 Génie Logiciel et Systèmes d'Information (L3 GLSI) à l'École Supérieure Polytechnique de Dakar (ESP/UCAD).
 
-</div>
+Salut, moi c'est Olympe 👋 Je transforme du café en code, et parfois en modèles de machine learning. Ce qui m'attire : l'IA, le développement web et les bases de données, avec un objectif, construire des solutions tech pensées pour l'Afrique.
 
-<!-- ═══════════════ COMPTEUR DE VISITES + BADGES ═══════════════ -->
-<div align="center">
-  
-![Profile Views](https://komarev.com/ghpvc/?username=Olympe976&label=Profile%20views&color=6C63FF&style=flat)
-[![GitHub followers](https://img.shields.io/github/followers/Olympe976?label=Follow&style=social)](https://github.com/Olympe976)
+Le reste du temps, je grimpe mon Elo sur Chess.com, un coup à la fois ♟️
 
-</div>
+**Contact :** [mahunaolympe@gmail.com](mailto:mahunaolympe@gmail.com)
 
----
+## Projets
 
-## 🧑‍💻 À propos de moi
+### OptiLens
 
-```python
-class Olympe:
-    def __init__(self):
-        self.name        = "Mahuna Olympe ATCHATIN"
-        self.role        = "Étudiant L2 GLSI @ ESP - UCAD"
-        self.focus       = ["Machine Learning", "Dev Web", "Bases de données", "IA"]
-        self.currently   = "Je transforme du café en code (et parfois en modèles ML)"
-        self.fun_fact    = "Je grimpe mon Elo sur Chess.com un coup à la fois ♟️"
+Simulateur d'optique géométrique : on règle la lentille et l'objet, l'application trace les rayons et calcule l'image obtenue. Disponible en ligne et en version Windows.
 
-    def get_current_goal(self):
-        return "Construire des solutions tech pensées pour l'Afrique 🌍"
-```
+[Ouvrir l'application](https://optilens-tech.vercel.app) | [Installateur Windows](https://github.com/Olympe976/OptiLens-releases)
 
+### SenSanté
 
----
+Assistant de pré-diagnostic (paludisme, grippe, typhoïde) à partir des symptômes du patient. Un modèle de machine learning propose un résultat, puis un LLM l'explique en français simple. Projet de cours, qui ne remplace pas un avis médical.
 
-## 🛠️ Ma stack
+Python, scikit-learn, FastAPI, Llama 3 (Groq), Docker
 
-<div align="center">
+[Essayer la démo](https://amo-enigma-sensante.hf.space/) | [Code](https://github.com/Olympe976/sensante)
 
-### Langages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### SenTransport
 
-### Frameworks & Outils
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+Application de consultation des lignes de bus de Dakar : recherche de lignes, carte des arrêts, arrêts les plus proches, météo et signalement d'incidents. Projet de cours.
 
-### Bases de données & Cloud
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗_HuggingFace-FFD21E?style=for-the-badge&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+React, Flask, Leaflet
 
-</div>
+[Code](https://github.com/Olympe976/sentransport)
 
----
+### Gestionnaire de bibliothèque municipale
 
-## 🚀 Projets phares
+Application Java en ligne de commande : catalogue, emprunts, amendes et livraisons entre annexes. Projet de cours réalisé à cinq. J'ai développé le module Amendes et Caisse et participé à l'intégration des autres modules.
 
+Java, PostgreSQL, JDBC
 
-<div align="center">
+[Code](https://github.com/Olympe976/Gestionnaire-Bibliotheque)
 
-<a href="https://github.com/Olympe976/sensante">
-  <img width="49%" src="https://amo-github-readme-stats.vercel.app/api/pin/?username=Olympe976&repo=sensante&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00D9FF&icon_color=6C63FF" />
-</a>
-<a href="https://github.com/Olympe976/sentransport">
-  <img width="49%" src="https://amo-github-readme-stats.vercel.app/api/pin/?username=Olympe976&repo=sentransport&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00D9FF&icon_color=6C63FF" />
-</a>
+### Gestionnaire de Notes
 
+Application Android de notes personnelles : couleurs, favoris, recherche, tri, partage et mode sombre. Projet réalisé à cinq. J'étais chef de dépôt et responsable de l'écran principal.
 
-<a href="https://github.com/Olympe976/Gestionnaire-Bibliotheque">
-  <img width="49%" src="https://amo-github-readme-stats.vercel.app/api/pin/?username=Olympe976&repo=Gestionnaire-Bibliotheque&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00D9FF&icon_color=6C63FF" />
-</a>
-<a href="https://github.com/Olympe976/Gestionnaire_notes">
-  <img width="49%" src="https://amo-github-readme-stats.vercel.app/api/pin/?username=Olympe976&repo=Gestionnaire_notes&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00D9FF&icon_color=6C63FF" />
-</a>
+Java, Android, Room (SQLite)
 
-</div>
+[Code](https://github.com/Olympe976/Gestionnaire_notes)
 
-<br/>
+[Voir tous mes dépôts](https://github.com/Olympe976?tab=repositories)
 
-<div align="center">
-  
-➡️ **[Voir tous mes projets](https://github.com/Olympe976?tab=repositories)**
+## Compétences
 
-</div>
+**Langages**
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
-## 📊 Mes stats GitHub
+**Web et mobile**
 
-<div align="center">
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 
-<img height="180em" src="https://amo-github-readme-stats.vercel.app/api?username=Olympe976&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27&title_color=00D9FF&icon_color=6C63FF"/>
-<img height="180em" src="https://amo-github-readme-stats.vercel.app/api/top-langs/?username=Olympe976&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00D9FF"/>
+**Données et IA**
 
-</div>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 
-<div align="center">
+**Outils**
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Olympe976&theme=tokyonight&hide_border=true&background=1a1b27&ring=00D9FF&fire=6C63FF&currStreakLabel=00D9FF)](https://git.io/streak-stats)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
-</div>
+**Réseaux :** [SSH, DHCP et DNS sous Linux](https://github.com/Olympe976/Services_Reseaux_Avances)
 
----
+## Certifications
 
-## 🐍 La preuve que je code (Snake)
+- CS50x et CS50P, Harvard University (edX), 2025
+- CCNA : Introduction to Networks, Cisco Networking Academy, 2025
+- HCIA-Datacom V1.0, Huawei, 2025
 
-<div align="center">
+## Mes contributions
 
-![Snake animation](https://raw.githubusercontent.com/Olympe976/Olympe976/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-## ♟️ Mon coin Chess.com
-
-<div align="center">
-
-> *"Chaque partie perdue m'apprend plus que dix gagnées."*
-
-<!-- Widget Elo live via l'API Chess.com — remplace shadowmaster010 -->
-<img src="https://img.shields.io/badge/Chess.com-Voir%20mon%20profil-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" />
-
-<!-- Astuce : lien direct vers ton profil -->
-[![Chess Rating](https://img.shields.io/badge/dynamic/json?url=https://api.chess.com/pub/player/shadowmaster010/stats&query=$.chess_rapid.last.rating&label=Elo%20Rapid&color=81B64C&style=for-the-badge&logo=chessdotcom&logoColor=white)](https://www.chess.com/member/shadowmaster010)
-
-</div>
-
----
-
-## 📫 Me contacter
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahunaolympe@gmail.com)
-
-
-</div>
-
-<!-- ═══════════════ BANNIÈRE DE FIN ═══════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:6C63FF&height=120&section=footer&text=Merci%20d'être%20passé%20!&fontColor=ffffff&fontSize=22&animation=fadeIn&fontAlignY=70" />
+![Serpent qui parcourt mes contributions GitHub](https://raw.githubusercontent.com/Olympe976/Olympe976/output/github-contribution-grid-snake-dark.svg)
